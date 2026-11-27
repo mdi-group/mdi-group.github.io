@@ -3,19 +3,19 @@
  ******************************************************************************/
  
 :root {
-  --global-bg-color: #fbf1c7;
-  --global-code-bg-color: #{$code-bg-color-light};
-  --global-text-color: #3c3836;
-  --global-text-color-light: #{$grey-color};
-  --global-theme-color: #{$blue-color};
-  --global-hover-color: #{$orange-color};
-  --global-address-color: #cc241d;
-  --global-footer-bg-color: #504945;
-  --global-footer-text-color: #ebdbb2;
-  --global-footer-link-color: #fbf1c7;
+  --global-bg-color: #ffffff;
+  --global-code-bg-color: #f0f0f0;
+  --global-text-color: #171717;
+  --global-text-color-light: #595959;
+  --global-theme-color: #a000a0;
+  --global-hover-color: #006b00;
+  --global-address-color: #a000a0;
+  --global-footer-bg-color: #000000;
+  --global-footer-text-color: #eeeeee;
+  --global-footer-link-color: #00ff00;
   --global-distill-app-color: #{$grey-color};
-  --global-divider-color: #d5c4a1;
-  --global-card-bg-color: #f2e5bc;
+  --global-divider-color: #cccccc;
+  --global-card-bg-color: #f3f3f3;
   --global-font-family: #{$terminal-font-family};
   --global-code-font-family: #{$terminal-font-family};
 
@@ -37,19 +37,19 @@
 }
 
 html[data-theme='dark'] {
-  --global-bg-color: #{$grey-color-dark};
-  --global-code-bg-color: #{$code-bg-color-dark};
-  --global-text-color: #{$grey-color-light};
-  --global-text-color-light: #a89984;
-  --global-theme-color: #8ec07c;
-  --global-hover-color: #fabd2f;
-  --global-address-color: #cc241d;
-  --global-footer-bg-color: #1d2021;
-  --global-footer-text-color: #d5c4a1;
-  --global-footer-link-color: #ebdbb2;
+  --global-bg-color: #101010;
+  --global-code-bg-color: #242424;
+  --global-text-color: #f5f5f5;
+  --global-text-color-light: #bcbcbc;
+  --global-theme-color: #00ff00;
+  --global-hover-color: #ff66ff;
+  --global-address-color: #ff66ff;
+  --global-footer-bg-color: #000000;
+  --global-footer-text-color: #eeeeee;
+  --global-footer-link-color: #00ff00;
   --global-distill-app-color: #{$grey-color-light};
-  --global-divider-color: #504945;
-  --global-card-bg-color: #{$grey-900};
+  --global-divider-color: #505050;
+  --global-card-bg-color: #1e1e1e;
   --global-font-family: #{$terminal-font-family};
   --global-code-font-family: #{$terminal-font-family};
 
