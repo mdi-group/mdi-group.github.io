@@ -2,7 +2,6 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='https://www.ucl.ac.uk/chemistry/'>Department of Chemistry</a>
 
 profile:
   align: right

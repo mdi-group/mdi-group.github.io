@@ -134,6 +134,29 @@ blockquote {
   }
 }
 
+.about-page .post-title .font-weight-bold {
+  color: var(--about-purple);
+}
+
+.standard-page .post-title {
+  color: var(--about-green);
+}
+
+.people-page article h1,
+.software-page article h2 {
+  color: var(--about-purple);
+}
+
+.post-description .scholar-link {
+  color: var(--about-purple);
+  text-decoration: underline;
+}
+
+.about-page .news > h2,
+.about-page .publications > h2 {
+  color: var(--about-green);
+}
+
 .news-scroll {
   background-color: var(--global-bg-color);
   color: var(--global-text-color);
@@ -543,7 +566,7 @@ footer.sticky-bottom {
     }
   }
   h2.year {
-    color: var(--global-divider-color);
+    color: var(--about-purple);
     border-top: 1px solid var(--global-divider-color);
     padding-top: 1rem;
     margin-top: 2rem;
@@ -583,6 +606,7 @@ footer.sticky-bottom {
         }
       }
       .title {
+        color: var(--publication-title-color);
         font-weight: bolder;
       }
       .author {

@@ -2,6 +2,7 @@
 layout: page
 permalink: /people/
 title: people
+page_class: people-page
 description: Group members
 nav: true
 ---
