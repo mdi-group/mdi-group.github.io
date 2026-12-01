@@ -147,6 +147,37 @@ blockquote {
   color: var(--about-purple);
 }
 
+.person-details {
+  margin: 1.5rem 0;
+
+  summary {
+    color: var(--about-purple);
+    cursor: pointer;
+    font-size: 2.5rem;
+    font-weight: 500;
+    list-style: none;
+  }
+
+  summary::-webkit-details-marker {
+    display: none;
+  }
+
+  summary::before {
+    content: "";
+    display: inline-block;
+    width: 0.45em;
+    height: 0.45em;
+    margin-right: 0.4em;
+    border-right: 0.08em solid currentColor;
+    border-bottom: 0.08em solid currentColor;
+    transform: translateY(-0.1em) rotate(-45deg);
+  }
+
+  &[open] summary::before {
+    transform: translateY(-0.2em) rotate(45deg);
+  }
+}
+
 .post-description .scholar-link {
   color: var(--about-purple);
   text-decoration: underline;
@@ -804,3 +835,12 @@ progress {
      display: block;
      height: inherit;
  }
+.about-tagline {
+  color: #fff;
+  background-color: #000;
+}
+
+html[data-theme='dark'] .about-tagline {
+  color: #000;
+  background-color: #fff;
+}
