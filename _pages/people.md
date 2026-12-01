@@ -85,12 +85,18 @@ Yuxuan is a PhD student in the group at UCL-he is exploring interfaces in energy
 <summary>Previous Members</summary>
 
 
-* Masaki Hiratsuka (visitor from April 2023 - March 2024) - Assoicate Prof. Kogakuin University
-* Irina Stanojevic (visitor in June 2024) - PhD candidate - University of Belgrade
-* Jaivin Gohil (summer student June - Aug 2024)
+* Kelvin Wong (PhD graduated 2026)
+* Daniel Totten (Summer Student 2026)
+* Michelle Thomaides (Summer Student 2026)
+* Benny Liu (Summer Student 2026)
+* Weihao Wang (Visitor from Tokyo University Spring 2025)
+* Jamie Swain (Summer Student 2025)
 * Jumanah Lazumi (Masters student 2024/25)
 * Junayd Ul Islam (Masters student 2024/25)
 * Issa Saddiq (Masters student 2024/25)
 * Weihang Wei (visitor 2024/25)
+* Jaivin Gohil (summer student June - Aug 2024)
+* Irina Stanojevic (visitor in June 2024) - PhD candidate - University of Belgrade
+* Masaki Hiratsuka (visitor from April 2023 - March 2024) - Assoicate Prof. Kogakuin University
 
 </details>
