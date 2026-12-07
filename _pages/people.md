@@ -82,6 +82,13 @@ Yuxuan is a PhD student in the group at UCL-he is exploring interfaces in energy
 </details>
 
 <details class="person-details" markdown="1">
+<summary>Michele Buonaguro</summary>
+
+Michele is a PhD student in the group at UCL. His project aims to create a machine learning-enhanced framework able to describe the behaviour of alloys and other disordered materials from their XRDs. During his master's in organic chemistry, he studied and produced a new class of small molecules called benzodiazaborines with the aim of tackling and reversing NDDs, and discovered a love for computational chemistry. Outside of work, he enjoys roaming and discovering new parts of London, playing videogames and reading sci-fi books.
+
+</details>
+
+<details class="person-details" markdown="1">
 <summary>Previous Members</summary>
 
 
