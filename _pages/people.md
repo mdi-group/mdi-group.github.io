@@ -89,6 +89,13 @@ Michele is a PhD student in the group at UCL. His project aims to create a machi
 </details>
 
 <details class="person-details" markdown="1">
+<summary>Michele Buonaguro</summary>
+
+Zibo is a PhD student in the MDIG. His PhD project focuses on developing large language models that can understand and reason about chemistry. Previously, he completed his MSc in Theoretical and Computational Chemistry at the University of Oxford, where he studied amorphous materials. During his undergraduate degree at UCL, he worked on similarity learning and machine learning for energy materials (in MDIG) and DFT modelling of room-temperature phosphorescence. Outside of research, Zibo enjoys chess, Apex Legends, reading (mostly history), and doing sports, and is always keen to explore new subjects, currently history and medicine.
+
+</details>
+
+<details class="person-details" markdown="1">
 <summary>Previous Members</summary>
 
 
